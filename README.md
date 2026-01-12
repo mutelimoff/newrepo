@@ -93,3 +93,4 @@
 - 23:12 Update README
 - 23:12 Proofread text
 - 23:12 Update README
+- 23:12 Fix typo
