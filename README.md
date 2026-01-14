@@ -28,3 +28,4 @@
 - 23:09 Small cleanup
 - 23:09 Improve wording
 - 23:09 Update README
+- 23:09 Clarify instructions
