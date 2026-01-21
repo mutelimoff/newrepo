@@ -62,3 +62,4 @@
 - 23:12 Proofread text
 - 23:12 Add note
 - 23:12 Clarify instructions
+- 23:12 Fix typo
